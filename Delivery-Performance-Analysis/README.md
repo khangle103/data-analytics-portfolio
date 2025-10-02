@@ -12,9 +12,9 @@ Power BI dashboard to analyze **~66K delivery orders** in a last‑mile logistic
 - Supported **policy & routing optimization** to improve SLA and reduce cost
 
 ## 🛠 Tools & Skills
-- **SQL** for data extraction/aggregation
+- **SQL**, **Excel**, and **Power BI** for data extraction, transformation, and visualization
 - **Power BI**: Power Query, data modeling, DAX (basic), layouting
-- **Core KPIs**: On‑time rate, delay distribution, cost ratio
+- **Core KPIs**: On-time rate, delay distribution, cost ratio
 
 ## 📂 Files
 - `Delivery_Performance_Analysis.pbix` *(add your PBIX file here)*
