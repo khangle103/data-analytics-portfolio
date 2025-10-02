@@ -1,8 +1,7 @@
-# Data Analytics Portfolio — Le Tan Xuan Khuong
+# Data Analytics Portfolio — Le Tan Xuan Khang
 
 ## 👋 About Me
-Data Analyst with **3+ years** in **transportation & supply chain analytics**. Proficient in **SQL** and **Power BI**. Passionate about **Food Delivery, E‑commerce, and F&B** analytics.
-
+Data Analyst with **6+ months** in **transportation & supply chain analytics**. Proficient in **SQL** and **Power BI**.
 ## 📂 Projects
 - **Delivery Performance Analysis** — last‑mile KPIs & cost ratios → [`Delivery-Performance-Analysis`](./Delivery-Performance-Analysis)
 - **FMCG Project** — sales & inventory performance → [`FMCG-Project`](./FMCG-Project)
