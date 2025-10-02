@@ -8,7 +8,7 @@ Interactive **benchmarking dashboard** for **~500 global companies**, enabling c
 - **Profit-to-Asset Ratio** and **Ranking shift** over time
 
 ## 🛠 Tools & Skills
-- **SQL** + **Power BI** for data model & visuals
+- **SQL**, **Excel**, and **Power BI** for data modeling, visualization, and analysis
 - Benchmarking analysis & drilldowns
 
 ## 📂 Files
