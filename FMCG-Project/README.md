@@ -9,8 +9,7 @@ Power BI dashboard assessing **sales and inventory** of FMCG products across **U
 - Trend breakdowns by **category** and **region**
 
 ## 🛠 Tools & Skills
-- **SQL** for ETL/aggregation
-- **Power BI** modeling & visualization
+- **SQL**, **Excel**, and **Power BI** for ETL, aggregation, modeling, and visualization
 - Inventory & sales **KPI tracking**
 
 ## 📂 Files
